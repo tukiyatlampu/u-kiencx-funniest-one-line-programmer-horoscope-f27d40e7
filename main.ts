@@ -15,6 +15,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One line, 102 characters, written verbatim to /output/entry.txt.
 const LINE =
   "Virgo, you'll become indispensable this week; someone will replace the runbook with your phone number.";
 
