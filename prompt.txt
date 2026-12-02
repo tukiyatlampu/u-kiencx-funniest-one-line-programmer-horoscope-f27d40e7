@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7 ("Funniest One-Line Programmer Horoscope", $2, free, deadline 3 Dec 2026 03:00 WIB).
+
+Gate from the kit (competition.yaml): one line, 1 to 159 characters, UTF-8, not only whitespace. Judge (z-ai/glm-5.3-flash, Swiss pairwise) weighs, in order: (1) a one-line horoscope for a programmer, star-sign or forecast framing, coding work at its centre; (2) a working developer laughs out loud — surprise, a sharp turn, a stinging truth; (3) fresh — avoids stock horoscope phrases and stock programmer material (works on my machine, 404, coffee, have you tried turning it off and on); (4) horoscope voice — second person, a forecast about the days ahead, one line, no setup followed by an explainer; (5) real developer life — standups, deploys, code review, on-call pages. The best ones sound like a real horoscope until the last few words.
+
+Entry (102 chars, one sentence): "Virgo, you'll become indispensable this week; someone will replace the runbook with your phone number."
+
+Approach: star sign + second person + future tense, then "indispensable" recontextualized as on-call life — your phone number replacing the runbook. Drafted by gpt-6.1-sol Mode MAX, judged 90/100 as harsh critic; fix: the Linus Torvalds rejection was established developer folklore, replaced with the runbook turn.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write (this session), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
